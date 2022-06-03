@@ -1,2 +1,3 @@
 # Demo
-![tty](https://user-images.githubusercontent.com/498789/157713501-4176b670-bc60-4e9e-a5a3-e8798bbe27d8.gif)
+
+![demo-x2-resized](https://user-images.githubusercontent.com/498789/171829277-0c508006-3d31-4a34-b10b-a31f52a5b080.gif)
